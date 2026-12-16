@@ -1,0 +1,11 @@
+System Modules:
+tkinter
+os
+time
+threading
+pickle
+
+Third party modules:
+customtkinter
+Pillow
+pygame
