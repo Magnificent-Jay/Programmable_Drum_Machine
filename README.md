@@ -133,7 +133,7 @@ systems, run the application from its Python source code.
 
 1.  Launch the application.
 2.  Use the Sample Loader to import one or more `.wav` percussion
-    samples.
+    samples. (Samples of this can be found in the `loops` folder in the repository.
 3.  Find the row corresponding to a loaded sample in the sequencer grid.
 4.  Click grid buttons to activate the beats where you want that sound
     to play.
