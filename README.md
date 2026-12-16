@@ -115,20 +115,19 @@ systems, run the application from its Python source code.
     pip install -r requirements.txt
     ```
 
-6.  Run the application's main Python script:
+6i.  Run the application's main Python script:
 
     ``` bash
-    python [INSERT MAIN PYTHON SCRIPT].py
+    python PDM_v3_dull_brown.py
     ```
 
     On systems where the Python command is `python3`, use:
 
     ``` bash
-    python3 [INSERT MAIN PYTHON SCRIPT].py
+    python3 PDM_v3_dull_brown.py
     ```
 
-    Replace the placeholder with the actual entry-point filename in the
-    repository.
+6ii.  ##  Or You Can Open The Script With Your Code Editor And Run It Directly.
 
 ## Creating Your First Beat
 
