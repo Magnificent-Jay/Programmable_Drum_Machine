@@ -151,8 +151,10 @@ You are welcome to try the application, explore the source code, and
 share feedback. Bug reports, suggestions, and ideas for improvement are
 appreciated.
 
-If you encounter an issue, please include: - Your operating system. -
-Whether you ran the Windows executable or the Python source. - The steps
-that led to the issue. - Any error message displayed.
+If you encounter an issue, please include: 
+- Your operating system.
+- Whether you ran the Windows executable or the Python source.
+- The steps that led to the issue.
+- Any error message displayed.
 
 Thank you for checking out the project!
