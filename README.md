@@ -19,6 +19,8 @@ sequencer layout.
 -   **Manage patterns:** Create and switch between multiple patterns.
 -   **Save and load projects:** Store your work and reopen it later.
 
+   Also: There are some sample files I created in the `JerryBeatz` folder, which you can load and play.
+
 ## My Improvements
 
 I made a few changes to the original implementation:
