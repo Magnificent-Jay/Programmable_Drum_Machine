@@ -115,7 +115,7 @@ systems, run the application from its Python source code.
     pip install -r requirements.txt
     ```
 
-6i.  Run the application's main Python script:
+6.  Run the application's main Python script:
 
     ``` bash
     python PDM_v3_dull_brown.py
@@ -127,7 +127,7 @@ systems, run the application from its Python source code.
     python3 PDM_v3_dull_brown.py
     ```
 
-6ii.  ##  Or You Can Open The Script With Your Code Editor And Run It Directly.
+#  Or You Can Open The Script With Your Code Editor And Run It Directly.
 
 ## Creating Your First Beat
 
