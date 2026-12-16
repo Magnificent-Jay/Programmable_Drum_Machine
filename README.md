@@ -60,7 +60,7 @@ the same project.
     git clone [INSERT GITHUB REPOSITORY URL]
     ```
 
-## Running on Windows
+## For Windows Users
 
 A standalone Windows executable is included with the project, so you do
 not need to install Python or the project's Python dependencies to run
@@ -68,17 +68,13 @@ that version.
 
 1.  Download or clone the repository.
 2.  Open the downloaded project folder.
-3.  Locate the packaged executable (**`DrumMachine.exe`**, if that is
-    the final executable name) in the location provided in the
+3.  Locate the packaged executable (**`main.exe`**) in the location provided in the
     repository.
 4.  Double-click the executable to launch the application.
 
-If Windows displays a security warning, only proceed if you downloaded
-the executable from this project's official repository and trust its
-source. You may need to select **More info → Run anyway**; the wording
-can vary by Windows version.
+If Windows displays a security warning, you may need to disable Windows defender to check it. ( This is because windows defender flags non-registered .exe files as viruses. If you're scared of this approach, try the other option of running the script directly.)
 
-## Running on Other Operating Systems
+## Running The Script Directly (For Users of Other Operating Systems)
 
 The standalone `.exe` is intended for Windows. On other operating
 systems, run the application from its Python source code.
